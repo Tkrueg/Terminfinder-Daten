@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T07:54:20.083Z",
+  "updatedAt": "2026-12-02T07:58:52.927Z",
   "events": [
     {
       "title": "Baby-Vormittag in der Stadtbibliothek",
@@ -1127,6 +1127,19 @@
       "source": "Abbensen",
       "sourceURL": "https://abbensen.info/termine/",
       "description": "",
+      "frequency": "special",
+      "region": "peine"
+    },
+    {
+      "title": "Weihnachtsmarkt Edemissen",
+      "category": "feste_maerkte",
+      "start": "2026-12-05T12:00:00.000Z",
+      "end": "2026-12-05T20:00:00.000Z",
+      "location": "Ehemaliges Schulgebäude, Buchenkamp 2, 31234 Edemissen",
+      "distance": 0,
+      "source": "Peiner Allgemeine Zeitung",
+      "sourceURL": "https://www.paz-online.de/anzeigen/weihnachtsmarkt-edemissen-2026-buntes-programm-mit-basteln-kutschfahrten-und-weihnachtsmann-UV3ZOPL6SZB5ZEHVYXVL7IVAUI.html",
+      "description": "Weihnachtsmarkt mit Live-Musik, Bastelaktionen und Kutschfahrten.",
       "frequency": "special",
       "region": "peine"
     },
