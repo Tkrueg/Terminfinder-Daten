@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-12T12:04:21.633Z",
+  "updatedAt": "2026-12-02T07:43:39.033Z",
   "events": [
     {
       "title": "Baby-Vormittag in der Stadtbibliothek",
@@ -953,6 +953,19 @@
       "region": "goslar"
     },
     {
+      "title": "Kieler Weihnachtsmarkt am Holstenplatz",
+      "category": "feste_maerkte",
+      "start": "2026-11-19T10:00:00.000Z",
+      "end": "2026-12-23T19:00:00.000Z",
+      "location": "Holstenplatz, Kiel",
+      "distance": 0,
+      "source": "kiel.de",
+      "sourceURL": "https://kiel.de/de/wirtschaft_arbeit/maerkte/weihnachtsmarkt.php",
+      "description": "So–Mi 11–20 Uhr, Do–Sa 11–21 Uhr. Am 23.12. bis 20 Uhr.",
+      "frequency": "special",
+      "region": "kiel"
+    },
+    {
       "title": "Celler Weihnachtsmarkt",
       "category": "feste_maerkte",
       "start": "2026-11-23T09:00:00.000Z",
@@ -978,6 +991,71 @@
       "region": "bremen"
     },
     {
+      "title": "Historischer Weihnachtsmarkt am Rathausmarkt",
+      "category": "feste_maerkte",
+      "start": "2026-11-23T10:00:00.000Z",
+      "end": "2026-12-23T20:00:00.000Z",
+      "location": "Rathausmarkt, 20095 Hamburg",
+      "distance": 0,
+      "source": "hamburg.de",
+      "sourceURL": "https://www.hamburg.de/tourismus/weihnachten-hamburg/weihnachtsmarkt-hamburg/weihnachtsmarkt-rathausmarkt-301092",
+      "description": "Täglich 11–21 Uhr.",
+      "frequency": "special",
+      "region": "hamburg"
+    },
+    {
+      "title": "Weihnachtsmarkt in Hannovers Altstadt",
+      "category": "feste_maerkte",
+      "start": "2026-11-23T10:00:00.000Z",
+      "end": "2026-12-22T20:00:00.000Z",
+      "location": "Marktkirche und Ballhofplatz, Hannover",
+      "distance": 0,
+      "source": "Visit Hannover",
+      "sourceURL": "https://www.visit-hannover.com/Event-Highlights%2C-Kultur-Freizeit/Top-Events-und-Veranstaltungen/Feste-und-Spezial/Weihnachten-in-Hannover-und-der-Region-%E2%80%93-Tipps-und-Ideen/Weihnachtsm%C3%A4rkte-Hannover-2026-%E2%80%93-M%C3%A4rkte-in-Stadt-und-Region/Weihnachtsmarkt-Hannover",
+      "description": "Rund um die Marktkirche mit historischem Markt und Finnischem Weihnachtsdorf. Täglich 11–21 Uhr im Dezember.",
+      "frequency": "special",
+      "region": "hannover"
+    },
+    {
+      "title": "Historischer Weihnachtsmarkt Osnabrück",
+      "category": "feste_maerkte",
+      "start": "2026-11-23T11:00:00.000Z",
+      "end": "2026-12-22T20:00:00.000Z",
+      "location": "Markt und Domvorplatz, Osnabrück",
+      "distance": 0,
+      "source": "erleben.osnabrueck.de",
+      "sourceURL": "https://erleben.osnabrueck.de/de/stadt-erleben/city-events/weihnachtsmarkt/service/",
+      "description": "Täglich 12–21 Uhr.",
+      "frequency": "special",
+      "region": "osnabrueckStadt"
+    },
+    {
+      "title": "Weihnachtsmarkt Wilhelmshaven",
+      "category": "feste_maerkte",
+      "start": "2026-11-23T13:00:00.000Z",
+      "end": "2026-12-28T20:00:00.000Z",
+      "location": "Valoisplatz, Wilhelmshaven",
+      "distance": 0,
+      "source": "www.wilhelmshaven.de",
+      "sourceURL": "https://www.wilhelmshaven.de/Kultur/Veranstaltungen/66357-Weihnachtsmarkt-Wilhelmshaven.html",
+      "description": "Bis 23.12. und am 27./28.12. 11–21 Uhr. Am 24.12. 11–13 Uhr, am 25./26.12. geschlossen.",
+      "frequency": "special",
+      "region": "wilhelmshaven"
+    },
+    {
+      "title": "Wolfenbütteler Weihnachtsmarkt",
+      "category": "feste_maerkte",
+      "start": "2026-11-24T10:00:00.000Z",
+      "end": "2026-12-23T20:00:00.000Z",
+      "location": "Innenstadt Wolfenbüttel",
+      "distance": 0,
+      "source": "www.wolfenbuettel.de",
+      "sourceURL": "https://www.wolfenbuettel.de/Veranstaltungen/Weihnachtsmarkt/",
+      "description": "Täglich 11–21 Uhr.",
+      "frequency": "special",
+      "region": "wolfenbuettel"
+    },
+    {
       "title": "Weihnachtsmarkt & Weihnachtswald Goslar",
       "category": "feste_maerkte",
       "start": "2026-11-25T08:00:00.000Z",
@@ -988,6 +1066,32 @@
       "description": "Goslarer Weihnachtsmarkt und Weihnachtswald vom 25. November bis 30. Dezember.",
       "frequency": "special",
       "region": "goslar"
+    },
+    {
+      "title": "Braunschweiger Weihnachtsmarkt",
+      "category": "feste_maerkte",
+      "start": "2026-11-25T16:45:00.000Z",
+      "end": "2026-12-29T19:00:00.000Z",
+      "location": "Dom St. Blasii und Platz der Deutschen Einheit, Braunschweig",
+      "distance": 0,
+      "source": "www.braunschweig.de",
+      "sourceURL": "https://www.braunschweig.de/weihnachtsmarkt/index.php",
+      "description": "Mo–Sa 10–21 Uhr, sonn- und feiertags 11–21 Uhr. Am 24./25.12. geschlossen, am 29.12. bis 20 Uhr.",
+      "frequency": "special",
+      "region": "braunschweig"
+    },
+    {
+      "title": "Kunsthandwerkermarkt im Heiligen-Geist-Hospital",
+      "category": "feste_maerkte",
+      "start": "2026-11-27T10:00:00.000Z",
+      "end": "2026-12-06T18:00:00.000Z",
+      "location": "Heiligen-Geist-Hospital, Koberg, 23552 Lübeck",
+      "distance": 0,
+      "source": "Lübeck Tourismus",
+      "sourceURL": "https://www.luebeck-tourismus.de/event/kunsthandwerkermarkt-heiligen-geist-hospital-2",
+      "description": "Täglich 11–19 Uhr.",
+      "frequency": "special",
+      "region": "luebeck"
     },
     {
       "title": "Lister Weihnachtsmarkt",
@@ -1634,6 +1738,19 @@
       "description": "Regelmäßiger Wochenmarkt laut offizieller kommunaler Quelle.",
       "frequency": "regular",
       "region": "goslar"
+    },
+    {
+      "title": "Saxophon-Quartett auf dem Weihnachtsmarkt",
+      "category": "feste_maerkte",
+      "start": "2026-12-19T16:00:00.000Z",
+      "end": "2026-12-19T18:00:00.000Z",
+      "location": "Weihnachtsbühne, Gifhorn",
+      "distance": 0,
+      "source": "www.stadt-gifhorn.de",
+      "sourceURL": "https://www.stadt-gifhorn.de/weihnachtsmarkt",
+      "description": "Konzert auf der Weihnachtsbühne.",
+      "frequency": "special",
+      "region": "gifhorn"
     },
     {
       "title": "Wochenmarkt Wittmund",
