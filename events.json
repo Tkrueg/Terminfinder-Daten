@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T07:43:39.033Z",
+  "updatedAt": "2026-12-02T07:54:20.083Z",
   "events": [
     {
       "title": "Baby-Vormittag in der Stadtbibliothek",
@@ -1092,6 +1092,19 @@
       "description": "Täglich 11–19 Uhr.",
       "frequency": "special",
       "region": "luebeck"
+    },
+    {
+      "title": "Weihnachtsstadt Peine",
+      "category": "feste_maerkte",
+      "start": "2026-11-27T10:00:00.000Z",
+      "end": "2026-12-23T19:00:00.000Z",
+      "location": "Historischer Marktplatz, Am Markt, 31224 Peine",
+      "distance": 0,
+      "source": "Tourismus Peine",
+      "sourceURL": "https://www.tourismus-peine.de/veranstaltung/weihnachtsstadt-peine-101396659/",
+      "description": "Täglich von 11 bis 20 Uhr. Weihnachtsmarkt am historischen Marktplatz und in der Innenstadt.",
+      "frequency": "special",
+      "region": "peine"
     },
     {
       "title": "Lister Weihnachtsmarkt",
